@@ -1,13 +1,12 @@
 # StudyAI v3 — Free Intelligent Study Planner
 
-100% Free · No API Key · Pastel UI · Full-featured
 
 ## Quick Start
 
 ```bash
 cd studyai-v3
 pip install streamlit plotly pandas bcrypt python-dotenv Pillow
-streamlit run app.py
+python start.py
 ```
 
 Open → http://localhost:8501
